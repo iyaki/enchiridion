@@ -4,7 +4,7 @@ notion_id: 42554f1c-7d23-81fa-b9c7-f6be5233676e
 notion_url: https://app.notion.com/p/tianma-if-edgeever-AI-native-note-taking-app-Evernote-Obsidian-alternative-Instant-all-platform--42554f1c7d2381fab9c7f6be5233676e
 last_edited: 2026-11-27T06:40:00.000Z
 source_url: https://github.com/tianma-if/edgeever
-tags: ["English", "Productivity", "Note-taking", "Web Application", "Open Source", "Cloud", "AI", "Tool", "Article", "GitHub"]
+tags: ["GitHub", "English", "Productivity", "Note-taking", "Web Application", "Open Source", "Cloud", "AI", "Tool", "Article"]
 ---
 EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity.
 

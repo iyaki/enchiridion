@@ -4,7 +4,7 @@ notion_id: 41d54f1c-7d23-81ac-b45a-ced9e94d3a76
 notion_url: https://app.notion.com/p/villadalmine-study-cybercirujas-Plataforma-educativa-self-service-contenido-de-certificaciones-LP-41d54f1c7d2381acb45aced9e94d3a76
 last_edited: 2026-11-19T05:52:00.000Z
 source_url: https://github.com/villadalmine/study-cybercirujas
-tags: ["GitHub", "English", "Español", "Education", "Learning", "Open Source", "AI", "Certification", "DevOps", "Tool", "Website"]
+tags: ["English", "Español", "Education", "Learning", "Open Source", "AI", "Certification", "DevOps", "Tool", "Website", "GitHub"]
 ---
 ## study.cybercirujas — free, open study material for IT certifications
 

@@ -4,7 +4,7 @@ notion_id: 6b81bf03-fb3e-4934-a562-aaa6e2690bd1
 notion_url: https://app.notion.com/p/MariaDB-Retaltional-MySQL-like-database-6b81bf03fb3e4934a562aaa6e2690bd1
 last_edited: 2026-09-21T17:15:00.000Z
 source_url: https://mariadb.org/
-tags: ["English", "Databases", "Tool"]
+tags: ["Tool", "English", "Databases"]
 ---
 ### MariaDB Server: the innovative open source database
 

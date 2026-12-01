@@ -4,7 +4,7 @@ notion_id: 42654f1c-7d23-8194-a6ea-e3bf8b49275a
 notion_url: https://app.notion.com/p/Stop-asking-users-what-they-want-by-Jina-Yoon-42654f1c7d238194a6eae3bf8b49275a
 last_edited: 2026-11-28T06:15:00.000Z
 source_url: https://newsletter.posthog.com/p/user-interviews
-tags: ["Article", "Blog", "PostHog", "English", "Product Management", "User Experience", "Communication"]
+tags: ["English", "Product Management", "User Experience", "Communication", "Article", "Blog", "PostHog"]
 ---
 If you ask users what they want, they will tell you what they _think_ they want.
 

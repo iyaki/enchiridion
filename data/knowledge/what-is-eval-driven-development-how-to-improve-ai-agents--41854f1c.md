@@ -4,7 +4,7 @@ notion_id: 41854f1c-7d23-8191-be18-c9bc8d72cab5
 notion_url: https://app.notion.com/p/What-Is-Eval-Driven-Development-How-to-Improve-AI-Agents-41854f1c7d238191be18c9bc8d72cab5
 last_edited: 2026-11-14T04:53:00.000Z
 source_url: https://www.langchain.com/blog/what-is-eval-driven-development
-tags: ["Article", "Tutorial", "LangChain Blog", "English", "Artificial Intelligence (AI)", "Development", "Productivity", "Software Development", "Testing"]
+tags: ["English", "Artificial Intelligence (AI)", "Development", "Productivity", "Software Development", "Testing", "Article", "Tutorial", "LangChain Blog"]
 ---
 ## Key Takeaways
 

@@ -4,7 +4,7 @@ notion_id: 9884de62-5363-4179-8405-bddc842ffa2b
 notion_url: https://app.notion.com/p/XR-Debug-Debug-utility-for-PHP-9884de62536341798405bddc842ffa2b
 last_edited: 2026-09-21T17:08:00.000Z
 source_url: https://docs.xrdebug.com/
-tags: ["English", "PHP", "Tool"]
+tags: ["PHP", "Tool", "English"]
 ---
 xrDebug (opens new window) is a lightweight web-based debug software. Play video (opens new window)
 

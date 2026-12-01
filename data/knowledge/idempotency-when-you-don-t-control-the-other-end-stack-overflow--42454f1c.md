@@ -4,7 +4,7 @@ notion_id: 42454f1c-7d23-8108-80b3-cb7ce9e13220
 notion_url: https://app.notion.com/p/Idempotency-when-you-don-t-control-the-other-end-Stack-Overflow-42454f1c7d23810880b3cb7ce9e13220
 last_edited: 2026-11-26T06:48:00.000Z
 source_url: https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/
-tags: ["Stack Overflow Blog", "English", "APIs", "Communication", "Error Handling", "Performance", "Productivity", "Article", "Note"]
+tags: ["English", "APIs", "Communication", "Error Handling", "Performance", "Productivity", "Article", "Note", "Stack Overflow Blog"]
 ---
 Idempotency looks like a solved problem. If you build the API, you accept an `Idempotency-Key` header, store it with the response, and when the same key comes back you return the stored response instead of doing the work again. Stripe explained this years ago, and most of us have copied it at some point.
 

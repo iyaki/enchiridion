@@ -4,7 +4,7 @@ notion_id: 42654f1c-7d23-817d-9860-db2eda087d70
 notion_url: https://app.notion.com/p/ThisIsTheWay-to-AI-42654f1c7d23817d9860db2eda087d70
 last_edited: 2026-11-28T06:15:00.000Z
 source_url: https://thisistheway.to/ai/
-tags: ["Article", "This is the Agile Way (Javier Garzas)", "English", "Agile", "Artificial Intelligence (AI)", "Learning", "Performance", "Systems Design / Software Architecture"]
+tags: ["English", "Agile", "Artificial Intelligence (AI)", "Learning", "Performance", "Systems Design / Software Architecture", "Article", "This is the Agile Way (Javier Garzas)"]
 ---
 ## The Improvement Loop
 

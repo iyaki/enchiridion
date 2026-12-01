@@ -4,7 +4,7 @@ notion_id: 42554f1c-7d23-819e-9cb8-f9f9a82a3a5c
 notion_url: https://app.notion.com/p/We-got-rid-of-Redis-and-made-our-API-4x-faster-Autumn-42554f1c7d23819e9cb8f9f9a82a3a5c
 last_edited: 2026-11-27T06:40:00.000Z
 source_url: https://useautumn.com/blog/moving-credit-deductions-off-redis-and-onto-kafka
-tags: ["DevOps", "Microservices", "APIs", "Performance", "Kafka", "Redis", "Database", "Backend", "Article", "Blog", "useautumn.com", "English"]
+tags: ["English", "DevOps", "Microservices", "APIs", "Performance", "Kafka", "Redis", "Database", "Backend", "Article", "Blog", "useautumn.com"]
 ---
 This month, we switched off the Redis store that held our credit balances. We handle roughly 430 million API requests a day at Autumn (a number that is growing quickly). And until this month, the majority of them went through Redis. We spent quite a lot of time fixing bugs in that setup. What convinced us to make the move was spending a Sunday rebuilding a cache that had been inadvertently deleted by our Redis provider.
 

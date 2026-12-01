@@ -4,7 +4,7 @@ notion_id: 6a0e310a-170e-4ed5-9167-3561a18ccfc3
 notion_url: https://app.notion.com/p/API-Platform-API-First-Framework-6a0e310a170e4ed591673561a18ccfc3
 last_edited: 2026-09-21T17:17:00.000Z
 source_url: https://api-platform.com/
-tags: ["English", "Web Development", "Backend", "REST API", "Tool", "Framework/Library"]
+tags: ["Tool", "Framework/Library", "English", "Web Development", "Backend", "REST API"]
 ---
 powered by
 

@@ -4,7 +4,7 @@ notion_id: 41d54f1c-7d23-81c3-994e-d5070deb1649
 notion_url: https://app.notion.com/p/AI-Hero-Real-AI-Engineering-by-Matt-Pocock-41d54f1c7d2381c3994ed5070deb1649
 last_edited: 2026-11-19T05:52:00.000Z
 source_url: https://www.aihero.dev/learn
-tags: ["Artificial Intelligence (AI)", "Programming", "Web Development", "Software Development", "Tool", "Article", "Tutorial", "AI Hero", "English"]
+tags: ["AI Hero", "English", "Artificial Intelligence (AI)", "Programming", "Web Development", "Software Development", "Tool", "Article", "Tutorial"]
 ---
 ## How can I get the most out of AI coding?
 

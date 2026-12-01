@@ -4,7 +4,7 @@ notion_id: 41854f1c-7d23-811c-9cbe-da28e77f3c30
 notion_url: https://app.notion.com/p/Optimising-Docker-Layers-for-Better-Caching-with-Nix-Graham-Christensen-41854f1c7d23811c9cbeda28e77f3c30
 last_edited: 2026-11-14T04:53:00.000Z
 source_url: https://grahamc.com/blog/nix-and-layered-docker-images/
-tags: ["English", "DevOps", "Docker", "Nix", "Containerization", "Performance", "Article", "Blog", "Graham Christensen"]
+tags: ["Graham Christensen", "English", "DevOps", "Docker", "Nix", "Containerization", "Performance", "Article", "Blog"]
 ---
 posted on October 01 2018
 

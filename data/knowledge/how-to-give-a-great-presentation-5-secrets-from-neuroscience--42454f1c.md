@@ -4,7 +4,7 @@ notion_id: 42454f1c-7d23-81b4-8d7b-df1fc321d0d1
 notion_url: https://app.notion.com/p/How-To-Give-A-Great-Presentation-5-Secrets-From-Neuroscience-42454f1c7d2381b48d7bdf1fc321d0d1
 last_edited: 2026-11-26T06:48:00.000Z
 source_url: https://bakadesuyo.com/2026/11/give-a-great-presentation/
-tags: ["Productivity", "Communication", "Presentation", "Learning", "Article", "Guide", "brennenputh.me", "English"]
+tags: ["English", "Productivity", "Communication", "Presentation", "Learning", "Article", "Guide", "brennenputh.me"]
 ---
 ![image](https://bakadesuyo.com/wp-content/uploads/2026/11/how-to-give-a-great-presentation.jpg)
 

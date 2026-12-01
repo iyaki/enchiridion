@@ -4,7 +4,7 @@ notion_id: 3f154f1c-7d23-812e-a34c-cc9ed9f0daed
 notion_url: https://app.notion.com/p/hieunc229-mailflare-Email-for-professionals-and-teams-3f154f1c7d23812ea34ccc9ed9f0daed
 last_edited: 2026-10-06T04:49:00.000Z
 source_url: https://github.com/hieunc229/mailflare
-tags: ["English", "Email", "Self-hosted", "Cloudflare", "Automation", "Collaboration", "Tool", "Service", "GitHub"]
+tags: ["Tool", "Service", "GitHub", "English", "Email", "Self-hosted", "Cloudflare", "Automation", "Collaboration"]
 ---
 ![image](https://github.com/hieunc229/mailflare/raw/main/public/icon-96.png)
 

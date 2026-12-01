@@ -4,7 +4,7 @@ notion_id: 41c54f1c-7d23-8187-a575-de720bf3e13c
 notion_url: https://app.notion.com/p/What-if-the-team-consisted-of-two-people-marcusoft-net-Learning-by-sharing-since-2006-41c54f1c7d238187a575de720bf3e13c
 last_edited: 2026-11-18T05:52:00.000Z
 source_url: https://www.marcusoft.net/2026/11/what-if-the-team-was-two-people.html
-tags: ["Article", "Blog", "marcusoft.net", "English", "Agile", "Product Management", "Team Management", "Communication"]
+tags: ["marcusoft.net", "English", "Agile", "Product Management", "Team Management", "Communication", "Article", "Blog"]
 ---
 The focus in product development now is a lot on output and making the individual product engineer more efficient. But in most interesting products I’ve been involved in building the challenge is really in how we coordinate and manage many people together.
 

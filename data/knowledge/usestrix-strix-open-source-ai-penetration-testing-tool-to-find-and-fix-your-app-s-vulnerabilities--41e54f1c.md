@@ -4,7 +4,7 @@ notion_id: 41e54f1c-7d23-81df-82c3-d31b191b5b3b
 notion_url: https://app.notion.com/p/usestrix-strix-Open-source-AI-penetration-testing-tool-to-find-and-fix-your-app-s-vulnerabilities-41e54f1c7d2381df82c3d31b191b5b3b
 last_edited: 2026-11-20T05:41:00.000Z
 source_url: https://github.com/usestrix/strix
-tags: ["DevOps", "Information Security", "Automation", "CI/CD", "APIs", "Testing", "Productivity", "Tool", "Article", "GitHub", "English"]
+tags: ["English", "DevOps", "Information Security", "Automation", "CI/CD", "APIs", "Testing", "Productivity", "Tool", "Article", "GitHub"]
 ---
 ![image](https://github.com/usestrix/.github/raw/main/imgs/cover.png)
 

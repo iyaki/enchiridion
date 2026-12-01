@@ -4,7 +4,7 @@ notion_id: 41e54f1c-7d23-81c2-83b4-d34b0a445e0e
 notion_url: https://app.notion.com/p/Web-Browser-Engineering-41e54f1c7d2381c283b4d34b0a445e0e
 last_edited: 2026-11-20T05:40:00.000Z
 source_url: https://browser.engineering/
-tags: ["Tool", "Article", "Medium", "English", "Web Development", "Programming", "Python", "Javascript", "Web Application", "Browser", "Development"]
+tags: ["Medium", "English", "Web Development", "Programming", "Python", "Javascript", "Web Application", "Browser", "Development", "Tool", "Article"]
 ---
 [Twitter](https://twitter.com/browserbook)
 

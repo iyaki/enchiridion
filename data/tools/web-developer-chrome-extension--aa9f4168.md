@@ -4,7 +4,7 @@ notion_id: aa9f4168-0463-40ae-ac61-8b823f769e6a
 notion_url: https://app.notion.com/p/Web-Developer-Chrome-extension-aa9f4168046340aeac618b823f769e6a
 last_edited: 2026-09-21T17:03:00.000Z
 source_url: https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm
-tags: ["English", "Web Development", "Untried", "Tool"]
+tags: ["Tool", "English", "Web Development", "Untried"]
 ---
 <!-- image hosted by Notion: its URL expires and is not preserved (ADR-05) -->
 

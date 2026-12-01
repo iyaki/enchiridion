@@ -4,7 +4,7 @@ notion_id: 41d54f1c-7d23-816b-943f-f69e901172c2
 notion_url: https://app.notion.com/p/The-Home-Repo-Pattern-41d54f1c7d23816b943ff69e901172c2
 last_edited: 2026-11-19T05:52:00.000Z
 source_url: https://www.aihero.dev/the-home-repo-pattern
-tags: ["Tool", "Article", "GitHub", "English", "DevOps", "Programming", "Automation", "Software Development", "Collaboration"]
+tags: ["DevOps", "Programming", "Automation", "Software Development", "Collaboration", "Tool", "Article", "GitHub", "English"]
 ---
 A [Home Repo](https://www.aihero.dev/ai-coding-dictionary/home-repo) is one repository that holds your [skills](https://www.aihero.dev/ai-coding-dictionary/skill), your [AGENTS.md](https://www.aihero.dev/ai-coding-dictionary/agents-md) and your shared docs. You run your [agent](https://www.aihero.dev/ai-coding-dictionary/agent) in the Home Repo. Its AGENTS.md holds a navigation pointer to each of your other repos, so the agent can open or clone them as it needs to.
 

@@ -223,6 +223,7 @@ func runSync(args []string) int {
 
 		return exitError
 	}
+	// #nosec G301 -- cache root holds public content; the umask still applies.
 	if err := os.MkdirAll(home, dirPerm); err != nil {
 		fmt.Fprintf(os.Stderr, "enchiridion: %v\n", err)
 

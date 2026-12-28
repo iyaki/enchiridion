@@ -157,7 +157,7 @@ overrides generic best practice. Say which one you are citing.
 
 ## Development
 
-Requirements: Go 1.25. Tooling (lint, security, mutation, architecture) is
+Requirements: Go 1.27. Tooling (lint, security, mutation, architecture) is
 installed with `.devcontainer/install-go-tools.sh`.
 
 ```sh

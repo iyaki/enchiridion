@@ -38,7 +38,7 @@ enchiridion search --dir ~/.local/share/enchiridion/knowledge "event sourcing"
 ls ~/.local/share/enchiridion/knowledge/ ~/.local/share/enchiridion/tools/
 ```
 
-Read the matching files before concluding. Refine with `tags` from frontmatter.
+Read the matching files before concluding. Refine with `tags` from frontmatter. Reading 4+ hits: batch them in one shell call — `for f in <files>; do echo "########## $f"; head -100 "$f"; done` — instead of one call per file; refine with a targeted re-read only when the head cut off the relevant section.
 
 ## Two-phase search
 
@@ -65,7 +65,9 @@ the phases order the search, they do not gate it.
 3. **Missing cache is a finding, not a failure**: if the directory does not
    exist or is empty, tell the user the mirror is not populated and how to fix
    it (`enchiridion sync`, requires their Notion token). Never invent or
-   simulate entries.
+   simulate entries. If an expected entry is absent, refresh first with
+   `enchiridion pull` — it is anonymous (GitHub, no Notion credentials) and
+   may lag a recent sync — before concluding the content is not mirrored.
 4. **Do not sync on your own**: syncing touches the user's Notion credentials —
    let the user run it.
 5. The mirror is about *recorded* precedents and curated knowledge. For
@@ -79,4 +81,23 @@ the phases order the search, they do not gate it.
    synced.
 7. **Precedence**: a repository's own recorded decisions (its ADRs /
    decision records) override the mirror; the mirror overrides generic best
-   practice. Say which one you are citing.
+   practice. Say which one you are citing. Applying it is a search step, not
+   a label: after the mirror hits, grep the current repo's decision records
+   (`docs/decisiones/`, `docs/tech/adr/`, or whatever its AGENTS.md names)
+   for the same topics and evaluate the question against BOTH sources —
+   alignment with recorded decisions strengthens the answer; a contradiction
+   between the idea and the repo's own ADRs is itself a finding to report.
+8. **Notion content outside the mirror → use the Notion connector, not the
+   login wall.** The user's workspace is shared with the Notion MCP
+   connector (`tool_search "notion query database"` →
+   `connectors__notion__QUERY_DATABASE`, `_QUERY_DATABASE_WITH_FILTER`,
+   `GET_PAGE_MARKDOWN`); when a referenced page/database has no mirror entry,
+   query it there instead of hitting the browser login wall. Query workflow:
+   the QUERY_DATABASE response is raw property JSON (~200 KB per 100 rows) —
+   parse it with execute_code (extract title/Categoría/Tipo/Estado/URL and
+   Descripción per row, dedupe, count) and paginate with the returned
+   `next_cursor`; never re-request pages already persisted to the spillover
+   file. In link-card databases the entry pages have EMPTY markdown bodies
+   (`GET_PAGE_MARKDOWN` returns "") — the properties ARE the content, so
+   evaluate from Descripción/URL, and say so when the depth of an entry is a
+   one-line summary rather than the source's full text.

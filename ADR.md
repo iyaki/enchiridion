@@ -490,6 +490,30 @@ historical, not current behavior.
 
 ---
 
+## ADR-26 — Skill description carries the search and citation rules
+
+**Context**: amends ADR-13 (description lists triggers only). A benchmark on
+2026-12-28 (20 design questions, one run each) scored the skill 15/20 on both
+GLM-5.4 and GLM-5.3-flash, against 19/20 and 20/20 for a two-line `AGENTS.md`
+rule. Those models mostly acted on the description without opening the skill
+body, so they skipped its citation rules. They also declared "no precedent"
+for entries that exist: `rg -il` lists files alphabetically and long output
+gets cut before the relevant entry.
+
+**Decision**: the description itself states when to consult, to use
+`enchiridion search` (ranked, ADR-24) with one short word first, to cite as
+`[Title](source_url)`, and to run three different searches before declaring
+no precedent. Inside the skill, `rg` is for tags, filenames and reading
+entries already found.
+
+**Consequences**: the skill now expects the CLI on PATH; filename matching is
+the documented fallback. The description must stay self-sufficient when
+edited. Claude Sonnet 5.6 scored 32/32 with the old and new skill alike, so
+the change targets models that do not open the body; the final wording has
+not been measured on GLM.
+
+---
+
 ## Verification of the real sync (pending implementation)
 
 The only piece not verifiable offline: live API calls. Manual smoke with an

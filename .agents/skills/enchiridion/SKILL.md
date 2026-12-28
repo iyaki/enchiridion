@@ -1,6 +1,6 @@
 ---
 name: enchiridion
-description: Consult iyaki's enchiridion knowledge base (mirrored Notion KB at ~/.local/share/enchiridion/knowledge/ for curated knowledge and ~/.local/share/enchiridion/tools/ for tools, services, and websites) as the primary source of truth before making or justifying technical decisions — choosing libraries, frameworks or tools; designing module or service structure; recommending design or architecture patterns; resolving disputes between alternatives; or citing how something was solved before. Grep the mirror, cite the entries used, and state explicitly when no precedent exists. Use whenever a decision could benefit from prior recorded knowledge.
+description: "Iyaki's knowledge base of saved articles, tools and recorded decisions. Consult it BEFORE answering any technical or team-process question that involves a choice or a design, including implementation tasks whose approach is open. Run `enchiridion search WORD` with the single most specific word, in its shortest form (`cach` rather than `caching strategy`), in English and in Spanish; add a second word only to narrow, since every word must match. Hits come ranked: read the top ones under `~/.local/share/enchiridion/`. Cite every entry used as `[Title](source_url)`. Say \"sin precedentes en enchiridion\" only after three ranked searches with different terms return nothing on topic."
 ---
 
 # Enchiridion
@@ -28,15 +28,21 @@ If the task is none of these, skip the mirror — do not grep speculatively.
 ## How to search
 
 ```sh
-# By content
-rg -il "event sourcing" ~/.local/share/enchiridion/knowledge/
+# Ranked, title matches first — one "path — title — source" line per hit
+enchiridion search sourcing | head -15
 # By tag (frontmatter)
 rg -l 'tags: .*ddd' ~/.local/share/enchiridion/knowledge/
-# Or with the CLI — one "path — title — source" line per hit
-enchiridion search --dir ~/.local/share/enchiridion/knowledge "event sourcing"
-# Inventory
-ls ~/.local/share/enchiridion/knowledge/ ~/.local/share/enchiridion/tools/
+# Without the CLI: match filenames, which are the titles
+rg --files ~/.local/share/enchiridion | rg -i 'event-sourc'
 ```
+
+Each term is a substring and all of them must appear in the entry, so one
+short word finds more than a phrase. Printed paths are relative to
+`~/.local/share/enchiridion/`.
+
+Find entries with the ranked search and keep `rg` for looking inside entries
+you already found: a content grep over the mirror lists hundreds of files in
+alphabetical order and gets cut, hiding the entry that is about your topic.
 
 Read the matching files before concluding. Refine with `tags` from frontmatter. Reading 4+ hits: batch them in one shell call — `for f in <files>; do echo "########## $f"; head -100 "$f"; done` — instead of one call per file; refine with a targeted re-read only when the head cut off the relevant section.
 
@@ -60,7 +66,9 @@ the phases order the search, they do not gate it.
    from). Fall back to `notion_url` only when the entry has no `source_url` —
    its origin is the Notion page itself. Never cite an entry by filename
    alone.
-2. **No precedents → say so explicitly** ("sin precedentes en enchiridion").
+2. **No precedents → say so explicitly** ("sin precedentes en enchiridion"),
+   once three ranked searches with different terms, in English and in
+   Spanish, returned nothing on topic.
    Never present a generic best practice as if it were recorded knowledge.
 3. **Missing cache is a finding, not a failure**: if the directory does not
    exist or is empty, tell the user the mirror is not populated and how to fix

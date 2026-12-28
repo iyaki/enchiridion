@@ -123,6 +123,7 @@ func classDirs(home string) (map[string]string, error) {
 		dirTools:     filepath.Join(home, dirTools),
 	}
 	for _, dir := range dirs {
+		// #nosec G301 -- mirror directories hold public content; the umask still applies.
 		if err := os.MkdirAll(dir, dirPerm); err != nil {
 			return nil, err
 		}

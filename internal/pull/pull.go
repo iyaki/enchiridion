@@ -215,10 +215,11 @@ func mirrorRelPath(name string) (rel string, ok bool) {
 }
 
 func writeFile(r io.Reader, target string) (err error) {
+	// #nosec G301 -- vendored mirror holds public content; the umask still applies.
 	if err := os.MkdirAll(filepath.Dir(target), dirPerm); err != nil {
 		return err
 	}
-	// #nosec G304 -- target is confined to out by the zip-slip check above.
+	// #nosec G302 G304 -- public content; target is confined to out by the zip-slip check above.
 	f, err := os.OpenFile(target, os.O_CREATE|os.O_TRUNC|os.O_WRONLY, filePerm)
 	if err != nil {
 		return err

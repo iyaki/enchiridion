@@ -116,6 +116,7 @@ func PageContent(meta model.PageMeta, blocks []model.Block) string {
 // so renames never accumulate duplicates (specs/architecture.md — identity
 // consistency). Returns the written path.
 func WritePage(dir string, meta model.PageMeta, blocks []model.Block) (string, error) {
+	// #nosec G301 -- mirror directories hold public content; the umask still applies.
 	if err := os.MkdirAll(dir, dirPerm); err != nil {
 		return "", err
 	}

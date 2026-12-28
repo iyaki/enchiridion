@@ -42,7 +42,7 @@
 
 ## Tooling Expectations
 
-- Go version: 1.25 (see `go.mod`).
+- Go version: 1.27 (see `go.mod`).
 - Mutation testing tool: `gremlins`.
 - Lint and security via `golangci-lint`, `govulncheck`, `gosec`, `go-arch-lint`, `gofmt`.
 

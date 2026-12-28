@@ -1,3 +1,3 @@
 module github.com/iyaki/enchiridion
 
-go 1.25
+go 1.27

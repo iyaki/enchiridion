@@ -4,7 +4,7 @@ notion_id: 43854f1c-7d23-8187-bbfd-ee560e167fa0
 notion_url: https://app.notion.com/p/Folio-read-and-review-folders-of-Markdown-43854f1c7d238187bbfdee560e167fa0
 last_edited: 2026-12-16T00:57:00.000Z
 source_url: https://crazzybot.github.io/folio/
-tags: ["English", "Documentation", "Markdown", "Productivity", "Software Development", "Collaboration", "Tool", "unknown"]
+tags: ["Documentation", "Markdown", "Productivity", "Software Development", "Collaboration", "Tool", "unknown", "English"]
 ---
 ## For the documents you have to read closely
 

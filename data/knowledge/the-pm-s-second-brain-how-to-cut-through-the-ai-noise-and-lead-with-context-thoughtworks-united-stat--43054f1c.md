@@ -4,7 +4,7 @@ notion_id: 43054f1c-7d23-81f2-a5c5-fee22f768aa5
 notion_url: https://app.notion.com/p/The-PM-s-second-brain-How-to-cut-through-the-AI-noise-and-lead-with-context-Thoughtworks-United-S-43054f1c7d2381f2a5c5fee22f768aa5
 last_edited: 2026-12-08T20:53:00.000Z
 source_url: https://www.thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context
-tags: ["Article", "Blog", "Thoughtworks", "English", "Product Management", "AI", "Collaboration", "Team Management", "Coaching"]
+tags: ["Thoughtworks", "English", "Product Management", "AI", "Collaboration", "Team Management", "Coaching", "Article", "Blog"]
 ---
 Published: December 01, 2026
 

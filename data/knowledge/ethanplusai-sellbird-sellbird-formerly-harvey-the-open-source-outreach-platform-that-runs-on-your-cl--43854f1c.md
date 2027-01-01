@@ -4,7 +4,7 @@ notion_id: 43854f1c-7d23-8149-881a-d1e130bf2f0a
 notion_url: https://app.notion.com/p/ethanplusai-sellbird-Sellbird-formerly-Harvey-the-open-source-outreach-platform-that-runs-on-you-43854f1c7d238149881ad1e130bf2f0a
 last_edited: 2026-12-16T00:57:00.000Z
 source_url: https://github.com/ethanplusai/sellbird
-tags: ["English", "Automation", "APIs", "Open Source", "Productivity", "Entrepreneurship", "Tool", "Article", "GitHub"]
+tags: ["Automation", "APIs", "Open Source", "Productivity", "Entrepreneurship", "Tool", "Article", "GitHub", "English"]
 ---
 ![image](https://github.com/ethanplusai/sellbird/raw/main/docs/brand/sellbird-wordmark.svg)
 

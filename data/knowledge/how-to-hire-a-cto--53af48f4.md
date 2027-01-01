@@ -4,7 +4,7 @@ notion_id: 53af48f4-2ea5-45af-9029-44c53c7a7fe9
 notion_url: https://app.notion.com/p/How-to-hire-a-CTO-53af48f42ea545af902944c53c7a7fe9
 last_edited: 2026-09-21T17:03:00.000Z
 source_url: https://www.notion.so/53af48f42ea545af902944c53c7a7fe9
-tags: ["English", "Entrepreneurship", "Career Growth", "Jobs", "Article", "madewithlove Blog"]
+tags: ["madewithlove Blog", "English", "Entrepreneurship", "Career Growth", "Jobs", "Article"]
 ---
 <!-- image hosted by Notion: its URL expires and is not preserved (ADR-05) -->
 

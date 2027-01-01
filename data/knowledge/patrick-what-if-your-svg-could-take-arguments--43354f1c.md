@@ -4,7 +4,7 @@ notion_id: 43354f1c-7d23-81d6-b8e4-ea85f1f20ced
 notion_url: https://app.notion.com/p/Patrick-What-if-your-SVG-could-take-arguments-43354f1c7d2381d6b8e4ea85f1f20ced
 last_edited: 2026-12-11T13:38:00.000Z
 source_url: https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/
-tags: ["English", "SVG", "Web Development", "Frontend", "CSS", "UX", "Article", "Patrick Brosset"]
+tags: ["Patrick Brosset", "English", "SVG", "Web Development", "Frontend", "CSS", "UX", "Article"]
 ---
 ![image](https://patrickbrosset.com/assets/link-params.avif)
 

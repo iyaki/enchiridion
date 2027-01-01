@@ -4,7 +4,7 @@ notion_id: 43454f1c-7d23-815a-9974-da66fc2493e1
 notion_url: https://app.notion.com/p/To-get-a-great-exit-don-t-build-for-an-exit-43454f1c7d23815a9974da66fc2493e1
 last_edited: 2026-12-12T13:39:00.000Z
 source_url: https://longform.asmartbear.com/exit-strategy/
-tags: ["Entrepreneurship", "Career Growth", "Leadership", "Product Management", "Article", "A Smart Bear: Longform", "English"]
+tags: ["Article", "A Smart Bear: Longform", "English", "Entrepreneurship", "Career Growth", "Leadership", "Product Management"]
 ---
 Business are rarely sold. If you build yours with the intent to sell, but nobody buys, what are you left running?
 

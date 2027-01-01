@@ -4,7 +4,7 @@ notion_id: 3fa54f1c-7d23-81df-8737-d16767dc41a0
 notion_url: https://app.notion.com/p/Antes-de-delegar-hacete-estas-6-preguntas-Sysarmy-El-blog-de-quienes-dan-soporte-3fa54f1c7d2381df8737d16767dc41a0
 last_edited: 2026-10-15T03:09:00.000Z
 source_url: https://sysarmy.com/blog/posts/antes-de-delegar-preguntate-estas-cosas/
-tags: ["Español", "Product Management", "Delegation", "Leadership", "Communication", "Article", "Note", "Sysarmy Blog"]
+tags: ["Article", "Note", "Sysarmy Blog", "Español", "Product Management", "Delegation", "Leadership", "Communication"]
 ---
 October 12, 2026
 — 6 minutos de lectura aprox.

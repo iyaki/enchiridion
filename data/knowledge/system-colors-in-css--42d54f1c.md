@@ -4,7 +4,7 @@ notion_id: 42d54f1c-7d23-81bd-aeb1-c423ba28289a
 notion_url: https://app.notion.com/p/System-Colors-in-CSS-42d54f1c7d2381bdaeb1c423ba28289a
 last_edited: 2026-12-05T05:58:00.000Z
 source_url: https://alvaromontoro.com/blog/68118/system-colors-in-css
-tags: ["Article", "Alvaro Montoro", "English", "Web Development", "CSS", "Frontend", "Web Application"]
+tags: ["English", "Web Development", "CSS", "Frontend", "Web Application", "Article", "Alvaro Montoro"]
 ---
 Almost seven years ago, I wrote a [series of articles](https://dev.to/alvaromontoro/series/5264) about the different ways of writing colors in CSS. [One of them covered named colors](https://alvaromontoro.com/blog/67872/named-colors) and, among other things, took a close look at system colors.
 

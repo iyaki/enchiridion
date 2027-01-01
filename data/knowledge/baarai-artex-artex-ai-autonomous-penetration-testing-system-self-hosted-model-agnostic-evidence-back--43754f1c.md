@@ -4,7 +4,7 @@ notion_id: 43754f1c-7d23-81b9-936a-ee908caeb0e4
 notion_url: https://app.notion.com/p/BaaRai-ARTEX-ARTEX-AI-autonomous-penetration-testing-system-Self-hosted-model-agnostic-evidence-43754f1c7d2381b9936aee908caeb0e4
 last_edited: 2026-12-15T18:16:00.000Z
 source_url: https://github.com/BaaRai/ARTEX
-tags: ["Tool", "Article", "GitHub", "English", "Information Security", "DevOps", "Software Development", "Automation", "Self-hosted", "Security"]
+tags: ["English", "Information Security", "DevOps", "Software Development", "Automation", "Self-hosted", "Security", "Tool", "Article", "GitHub"]
 ---
 ---
 

@@ -4,7 +4,7 @@ notion_id: 43954f1c-7d23-8160-9ff1-c60893ce562e
 notion_url: https://app.notion.com/p/latent-spaces-brag-You-built-it-Now-brag-Turn-the-project-you-just-created-into-a-short-shareabl-43954f1c7d2381609ff1c60893ce562e
 last_edited: 2026-12-17T04:38:00.000Z
 source_url: https://github.com/latent-spaces/brag
-tags: ["GitHub", "English", "Automation", "Video", "Web Development", "Creative", "Open Source", "Tool", "Service"]
+tags: ["English", "Automation", "Video", "Web Development", "Creative", "Open Source", "Tool", "Service", "GitHub"]
 ---
 **You built it. Now brag.**
 

@@ -4,7 +4,7 @@ notion_id: 43754f1c-7d23-81be-ab02-f13927fc6cc3
 notion_url: https://app.notion.com/p/Template-Library-General-Legal-43754f1c7d2381beab02f13927fc6cc3
 last_edited: 2026-12-15T18:16:00.000Z
 source_url: https://general.legal/library
-tags: ["English", "Legal", "Templates", "Tool", "Website", "Official Website"]
+tags: ["Tool", "Website", "Official Website", "English", "Legal", "Templates"]
 ---
 [General-Legal/legal-templates: Public collection of high-quality templates created by General Legal attorneys with CC0 license](https://github.com/General-Legal/legal-templates)
 

@@ -4,7 +4,7 @@ notion_id: 44754f1c-7d23-815d-98a0-f28d932fd448
 notion_url: https://app.notion.com/p/bashly-framework-bashly-Bash-command-line-framework-and-CLI-generator-44754f1c7d23815d98a0f28d932fd448
 last_edited: 2026-12-31T04:58:00.000Z
 source_url: https://github.com/bashly-framework/bashly
-tags: ["Tool", "GitHub", "English", "Command Line", "Shell/Bash", "Docker", "Ruby", "Developer Tools"]
+tags: ["English", "Command Line", "Shell/Bash", "Docker", "Ruby", "Developer Tools", "Tool", "GitHub"]
 ---
 ![image](https://github.com/bashly-framework/bashly/raw/master/support/img/bashly-logo.svg)
 

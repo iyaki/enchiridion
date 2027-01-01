@@ -4,7 +4,7 @@ notion_id: 43754f1c-7d23-81a5-af57-d60405697236
 notion_url: https://app.notion.com/p/we-promise-sure-The-personal-finance-app-for-everyone-by-everyone-43754f1c7d2381a5af57d60405697236
 last_edited: 2026-12-15T18:16:00.000Z
 source_url: https://github.com/we-promise/sure
-tags: ["English", "Español", "Others", "Web Development", "Docker", "Self-hosted", "Finance", "Open Source", "Community", "Tool", "Service", "GitHub"]
+tags: ["GitHub", "English", "Español", "Others", "Web Development", "Docker", "Self-hosted", "Finance", "Open Source", "Community", "Tool", "Service"]
 ---
 ![image](https://camo.githubusercontent.com/2cdca229639bcc955ff9272d32935dcfe374681940e1fb45befc6191190c895a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41736b2d4465657057696b692d626c7565)
 

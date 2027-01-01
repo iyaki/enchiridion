@@ -4,7 +4,7 @@ notion_id: b4b1e672-2f73-47ec-8911-51908cf32027
 notion_url: https://app.notion.com/p/fx-Terminal-JSON-Viewer-b4b1e6722f7347ec891151908cf32027
 last_edited: 2026-09-21T17:09:00.000Z
 source_url: https://github.com/antonmedv/fx
-tags: ["English", "Programming", "Tool"]
+tags: ["Programming", "Tool", "English"]
 ---
 ## Folders and files
 

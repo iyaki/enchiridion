@@ -4,7 +4,7 @@ notion_id: 42454f1c-7d23-8149-8655-cab5de6b675f
 notion_url: https://app.notion.com/p/Engineering-Vitals-In-The-Age-Of-AI-Octopus-blog-42454f1c7d2381498655cab5de6b675f
 last_edited: 2026-11-26T06:48:00.000Z
 source_url: https://octopus.com/blog/engineering-vitals-in-the-age-of-ai
-tags: ["Octopus Blog", "English", "Software Development", "AI", "Team Management", "Product Management", "Engineering", "Metrics", "Performance", "Article"]
+tags: ["English", "Software Development", "AI", "Team Management", "Product Management", "Engineering", "Metrics", "Performance", "Article", "Octopus Blog"]
 ---
 Every engineering organization is being asked the same question right now: is AI actually making us better at building software?
 

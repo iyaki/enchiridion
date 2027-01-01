@@ -4,7 +4,7 @@ notion_id: 76c09edd-dcc3-412a-a90b-e80432b50257
 notion_url: https://app.notion.com/p/Reviewpad-Fast-secure-and-automatic-code-review-76c09edddcc3412aa90be80432b50257
 last_edited: 2026-09-21T17:02:00.000Z
 source_url: https://snyk.io/blog/welcoming-reviewpad-to-snyk/
-tags: ["Service", "English", "Programming", "Productivity", "Untried"]
+tags: ["English", "Programming", "Productivity", "Untried", "Service"]
 ---
 <!-- image hosted by Notion: its URL expires and is not preserved (ADR-05) -->
 

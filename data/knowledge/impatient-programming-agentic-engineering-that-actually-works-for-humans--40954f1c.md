@@ -4,7 +4,7 @@ notion_id: 40954f1c-7d23-81d7-a9f4-cdd9c1d89627
 notion_url: https://app.notion.com/p/Impatient-Programming-Agentic-engineering-that-actually-works-for-humans-40954f1c7d2381d7a9f4cdd9c1d89627
 last_edited: 2026-10-30T04:19:00.000Z
 source_url: https://impatientprogramming.org/
-tags: ["English", "Agile", "Product Management", "Software Development", "Decision Making", "Systems Design / Software Architecture", "Programming", "Article", "Guide", "impatientprogramming.org"]
+tags: ["Article", "Guide", "impatientprogramming.org", "English", "Agile", "Product Management", "Software Development", "Decision Making", "Systems Design / Software Architecture", "Programming"]
 ---
 Agentic engineering that actually works for humans.
 

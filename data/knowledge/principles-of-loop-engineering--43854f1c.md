@@ -4,7 +4,7 @@ notion_id: 43854f1c-7d23-81ed-8fb4-c7f8ff051c68
 notion_url: https://app.notion.com/p/Principles-of-Loop-Engineering-43854f1c7d2381ed8fb4c7f8ff051c68
 last_edited: 2026-12-16T00:57:00.000Z
 source_url: https://jonathannen.com/principles-of-loop-engineering/
-tags: ["English", "Software Development", "Artificial Intelligence (AI)", "Testing", "Principles", "Agile", "Article", "Tutorial", "Jonathan N. Blog"]
+tags: ["Article", "Tutorial", "Jonathan N. Blog", "English", "Software Development", "Artificial Intelligence (AI)", "Testing", "Principles", "Agile"]
 ---
 Loop Engineering aims to design loops that allow AI to work autonomously, evaluate results, and provide corrections. Repeatedly.
 

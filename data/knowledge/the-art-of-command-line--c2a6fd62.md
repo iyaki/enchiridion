@@ -4,7 +4,7 @@ notion_id: c2a6fd62-bfa5-40c3-a278-fe3ab5067938
 notion_url: https://app.notion.com/p/The-Art-of-Command-Line-c2a6fd62bfa540c3a278fe3ab5067938
 last_edited: 2026-09-21T17:26:00.000Z
 source_url: https://github.com/jlevy/the-art-of-command-line#the-art-of-command-line
-tags: ["English", "Español", "Others", "Linux", "Book"]
+tags: ["Book", "English", "Español", "Others", "Linux"]
 ---
 [https://github.com/jlevy/the-art-of-command-line#the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line#the-art-of-command-line)
 

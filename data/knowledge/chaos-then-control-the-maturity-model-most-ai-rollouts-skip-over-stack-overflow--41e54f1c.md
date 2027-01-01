@@ -4,7 +4,7 @@ notion_id: 41e54f1c-7d23-817b-9d04-c8605bb02bf6
 notion_url: https://app.notion.com/p/Chaos-then-control-the-maturity-model-most-AI-rollouts-skip-over-Stack-Overflow-41e54f1c7d23817b9d04c8605bb02bf6
 last_edited: 2026-11-20T05:41:00.000Z
 source_url: https://stackoverflow.blog/2026/11/19/chaos-then-control/
-tags: ["Stack Overflow Blog", "English", "Artificial Intelligence (AI)", "Agile", "Product Management", "Leadership", "DevOps", "Tool", "Article"]
+tags: ["English", "Artificial Intelligence (AI)", "Agile", "Product Management", "Leadership", "DevOps", "Tool", "Article", "Stack Overflow Blog"]
 ---
 Every engineering org has rolled out AI coding tools by now, but far fewer have actually seen the outcomes they were hoping for.
 

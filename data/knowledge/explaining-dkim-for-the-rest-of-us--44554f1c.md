@@ -4,7 +4,7 @@ notion_id: 44554f1c-7d23-8170-b459-dc23e0fce564
 notion_url: https://app.notion.com/p/Explaining-DKIM-for-the-rest-of-us-44554f1c7d238170b459dc23e0fce564
 last_edited: 2026-12-29T05:53:00.000Z
 source_url: https://www.lucasfcosta.com/blog/explaining-dkim
-tags: ["English", "Email", "Information Security", "Technical Debt", "Security", "Protocols", "Article", "Lucas F. Costa Blog"]
+tags: ["Article", "Lucas F. Costa Blog", "English", "Email", "Information Security", "Technical Debt", "Security", "Protocols"]
 ---
 For most programmers, DKIM is a ritual involving the publication of a very long DNS record. Like many ceremonies, it is often performed without understanding why it exists or what it does.
 

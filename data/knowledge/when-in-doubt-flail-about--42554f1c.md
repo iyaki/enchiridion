@@ -4,7 +4,7 @@ notion_id: 42554f1c-7d23-81fb-9ad8-db607d780713
 notion_url: https://app.notion.com/p/When-in-doubt-flail-about-42554f1c7d2381fb9ad8db607d780713
 last_edited: 2026-11-27T06:40:00.000Z
 source_url: https://www.seangoedecke.com/when-in-doubt-flail-about/
-tags: ["English", "Productivity", "Leadership", "Decision Making", "Career Growth", "Article", "The Valuable Dev"]
+tags: ["The Valuable Dev", "English", "Productivity", "Leadership", "Decision Making", "Career Growth", "Article"]
 ---
 When you’re working in an unclear situation — you have no clear guidance, or you don’t know what will help — the best course of action is often just to flail about. This sounds counter-intuitive. Wouldn’t it be better to be cautious and wait until you have a better understanding of what’s going on? Typically not.
 

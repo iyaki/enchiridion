@@ -4,7 +4,7 @@ notion_id: 40654f1c-7d23-81b5-ad2d-d9d4e65274c1
 notion_url: https://app.notion.com/p/Fully-customise-your-select-elements-tempertemper-40654f1c7d2381b5ad2dd9d4e65274c1
 last_edited: 2026-10-27T03:40:00.000Z
 source_url: https://www.tempertemper.net/blog/fully-customise-your-select-elements
-tags: ["Accessibility", "CSS", "HTML", "Web Development", "Frontend", "Article", "Tutorial", "tempertemper", "English"]
+tags: ["Article", "Tutorial", "tempertemper", "English", "Accessibility", "CSS", "HTML", "Web Development", "Frontend"]
 ---
 Posted  25th October 2026
             

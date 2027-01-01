@@ -4,7 +4,7 @@ notion_id: 9cc279e5-207f-44d4-8ddd-cc27f46b4ad5
 notion_url: https://app.notion.com/p/Sell-Design-Build-9cc279e5207f44d48dddcc27f46b4ad5
 last_edited: 2026-09-21T16:58:00.000Z
 source_url: https://www.notion.so/9cc279e5207f44d48dddcc27f46b4ad5
-tags: ["English", "Entrepreneurship", "Product Management", "Article", "Tyler Hogge"]
+tags: ["Tyler Hogge", "English", "Entrepreneurship", "Product Management", "Article"]
 ---
 > “Victorious warriors win first and then go to war, while defeated warriors go to war first and then seek to win.” –Sun Tzu
 

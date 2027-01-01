@@ -4,7 +4,7 @@ notion_id: 43e54f1c-7d23-81ce-8934-fe1f33e27ed1
 notion_url: https://app.notion.com/p/Don-t-decide-even-when-they-ask-you-to-43e54f1c7d2381ce8934fe1f33e27ed1
 last_edited: 2026-12-22T05:30:00.000Z
 source_url: https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to/
-tags: ["jennywanger.com", "English", "Product Management", "Coaching", "Decision Making", "Leadership", "Article"]
+tags: ["English", "Product Management", "Coaching", "Decision Making", "Leadership", "Article", "jennywanger.com"]
 ---
 ### When someone on your team asks “X or Y?”, your answer is usually the wrong one.
 

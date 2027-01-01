@@ -4,7 +4,7 @@ notion_id: 42d54f1c-7d23-817c-851e-d1b6a53bff42
 notion_url: https://app.notion.com/p/Flagsmith-flagsmith-Flagsmith-is-an-open-source-feature-flag-platform-with-remote-config-and-experi-42d54f1c7d23817c851ed1b6a53bff42
 last_edited: 2026-12-05T05:57:00.000Z
 source_url: https://github.com/Flagsmith/flagsmith
-tags: ["DevOps", "Feature Flag", "Remote Access", "Software Development", "A/B Testing", "Integration", "Cloud", "Open Source", "Tool", "Service", "GitHub", "English"]
+tags: ["English", "DevOps", "Feature Flag", "Remote Access", "Software Development", "A/B Testing", "Integration", "Cloud", "Open Source", "Tool", "Service", "GitHub"]
 ---
 ![image](https://github.com/Flagsmith/flagsmith/raw/main/static-files/flagsmith-cover.png)
 

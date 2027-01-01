@@ -4,7 +4,7 @@ notion_id: 4e65b2cb-bd2f-4584-a79c-2a567d239694
 notion_url: https://app.notion.com/p/Spotify-Backstage-Developer-portals-4e65b2cbbd2f4584a79c2a567d239694
 last_edited: 2026-09-21T17:25:00.000Z
 source_url: https://backstage.spotify.com/
-tags: ["Programming", "DevOps", "System Design / Software Architecture", "Untried", "Tool", "Framework/Library", "English"]
+tags: ["English", "Programming", "DevOps", "System Design / Software Architecture", "Untried", "Tool", "Framework/Library"]
 ---
 [https://backstage.spotify.com/](https://backstage.spotify.com/)
 

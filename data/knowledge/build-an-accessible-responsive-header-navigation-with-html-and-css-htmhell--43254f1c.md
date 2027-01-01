@@ -4,7 +4,7 @@ notion_id: 43254f1c-7d23-8172-869b-dea1cb005286
 notion_url: https://app.notion.com/p/Build-an-Accessible-Responsive-Header-Navigation-with-HTML-and-CSS-HTMHell-43254f1c7d238172869bdea1cb005286
 last_edited: 2026-12-10T12:56:00.000Z
 source_url: https://www.htmhell.dev/adventcalendar/2026/7/
-tags: ["Article", "Tutorial", "HTMHell", "English", "Web Development", "HTML", "CSS", "Accessibility", "Responsive Design", "Frontend"]
+tags: ["English", "Web Development", "HTML", "CSS", "Accessibility", "Responsive Design", "Frontend", "Article", "Tutorial", "HTMHell"]
 ---
 by [Michaël Vanderheyden](https://th3s4mur41.me/) published on Dec 07, 2026
 

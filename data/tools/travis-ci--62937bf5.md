@@ -4,7 +4,7 @@ notion_id: 62937bf5-422d-4d81-a2b6-96c2e2462a54
 notion_url: https://app.notion.com/p/Travis-CI-62937bf5422d4d81a2b696c2e2462a54
 last_edited: 2026-09-21T17:15:00.000Z
 source_url: https://www.travis-ci.com/
-tags: ["Continuous Integration/Continuous Delivery", "DevOps", "Untried", "Service", "English"]
+tags: ["English", "Continuous Integration/Continuous Delivery", "DevOps", "Untried", "Service"]
 ---
 ## How developers build simple, trustworthy CI/CD pipelines
 

@@ -4,7 +4,7 @@ notion_id: 40654f1c-7d23-816a-bd7e-e13e98e44c1d
 notion_url: https://app.notion.com/p/UTS-39-Unicode-Security-Mechanisms-40654f1c7d23816abd7ee13e98e44c1d
 last_edited: 2026-10-27T03:40:00.000Z
 source_url: https://unicode.org/reports/tr39/
-tags: ["Unicode", "English", "Information Security", "Unicode", "Security", "Documentation", "Article", "Note"]
+tags: ["Information Security", "Unicode", "Security", "Documentation", "Article", "Note", "Unicode", "English"]
 ---
 ## Unicode® Technical Standard #39
 

@@ -4,7 +4,7 @@ notion_id: 42554f1c-7d23-8181-a373-f80f68b4fb48
 notion_url: https://app.notion.com/p/Dangerous-advice-for-software-engineers-42554f1c7d238181a373f80f68b4fb48
 last_edited: 2026-11-27T06:40:00.000Z
 source_url: https://www.seangoedecke.com/dangerous-advice/
-tags: ["English", "Career Growth", "Decision Making", "Product Management", "Communication", "Article", "Sean Goedecke"]
+tags: ["Article", "Sean Goedecke", "English", "Career Growth", "Decision Making", "Product Management", "Communication"]
 ---
 I’m a big fan of “sharp tools”. These are tools that are powerful enough to be hugely helpful or harmful, depending on how they’re used. Most forms of direct production access are in this category: like ssh or kubectl, or a read-write prod SQL console. It’s also possible to give “dangerous advice”. Dangerous advice is dangerous because (like sharp tools) it takes competence and judgment to use well. Giving the wrong person dangerous advice is like giving the wrong person production SQL access — they might go off and do something enormously destructive with it.
 

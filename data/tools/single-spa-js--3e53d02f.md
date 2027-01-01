@@ -4,7 +4,7 @@ notion_id: 3e53d02f-0b69-4cb8-b42e-a6a5805d01e3
 notion_url: https://app.notion.com/p/Single-SPA-Js-3e53d02f0b694cb8b42ea6a5805d01e3
 last_edited: 2026-09-21T17:09:00.000Z
 source_url: https://single-spa.js.org/
-tags: ["English", "Frontend", "Untried", "Framework/Library"]
+tags: ["Framework/Library", "English", "Frontend", "Untried"]
 ---
 ## Framework freedom
 

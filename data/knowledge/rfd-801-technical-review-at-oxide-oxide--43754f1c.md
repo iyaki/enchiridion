@@ -4,7 +4,7 @@ notion_id: 43754f1c-7d23-81c9-984b-d93d83e899ba
 notion_url: https://app.notion.com/p/RFD-801-Technical-Review-at-Oxide-Oxide-43754f1c7d2381c9984bd93d83e899ba
 last_edited: 2026-12-15T18:16:00.000Z
 source_url: https://rfd.shared.oxide.computer/rfd/0801
-tags: ["English", "System Design / Software Architecture", "Code Review", "Collaboration", "Product Management", "Team Management", "Article", "Guide", "Oxide"]
+tags: ["System Design / Software Architecture", "Code Review", "Collaboration", "Product Management", "Team Management", "Article", "Guide", "Oxide", "English"]
 ---
 > If you want to go fast, go alone; if you want to go far, go together.
 

@@ -4,7 +4,7 @@ notion_id: 43754f1c-7d23-819c-a3a3-c814ac0831a9
 notion_url: https://app.notion.com/p/AI-coding-subscriptions-compared-by-Coding-Plan-Index-Claude-ChatGPT-Gemini-Copilot-subvalue-43754f1c7d23819ca3a3c814ac0831a9
 last_edited: 2026-12-15T18:16:00.000Z
 source_url: https://subvalue.app/
-tags: ["English", "Artificial Intelligence (AI)", "Product Management", "Software Development", "Article", "subvalue"]
+tags: ["Article", "subvalue", "English", "Artificial Intelligence (AI)", "Product Management", "Software Development"]
 ---
 Highest Coding Plan Index one person, monthlyup to $20[**Google AI Pro**](https://subvalue.app/plans/google-ai-pro/)**621**up to $100[**Google AI Ultra 5×**](https://subvalue.app/plans/google-ai-ultra-5x/)**3,280**up to $200[**Google AI Ultra 20×**](https://subvalue.app/plans/google-ai-ultra-20x/)**13,100**
 

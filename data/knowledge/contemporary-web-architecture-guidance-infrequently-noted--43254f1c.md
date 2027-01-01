@@ -4,7 +4,7 @@ notion_id: 43254f1c-7d23-81c7-a827-dc75d3748d62
 notion_url: https://app.notion.com/p/Contemporary-Web-Architecture-Guidance-Infrequently-Noted-43254f1c7d2381c7a827dc75d3748d62
 last_edited: 2026-12-10T12:56:00.000Z
 source_url: https://infrequently.org/2026/12/contemporary-web-architecture-guidance
-tags: ["Article", "Guide", "The Valuable Dev", "English", "Web Development", "System Design / Software Architecture", "Performance", "Project Management"]
+tags: ["English", "Web Development", "System Design / Software Architecture", "Performance", "Project Management", "Article", "Guide", "The Valuable Dev"]
 ---
 ### Part 1: New Projects
 

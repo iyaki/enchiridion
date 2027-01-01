@@ -4,7 +4,7 @@ notion_id: 44654f1c-7d23-81af-82b8-fa4126fad104
 notion_url: https://app.notion.com/p/Blue-Oak-Council-Easy-to-read-practical-solutions-to-software-licensing-problems-Open-Source-Li-44654f1c7d2381af82b8fa4126fad104
 last_edited: 2026-12-30T04:54:00.000Z
 source_url: https://blueoakcouncil.org/
-tags: ["Open Source", "Software Development", "Legal", "Education", "Documentation", "Website", "Article", "Blue Oak Council", "English"]
+tags: ["Blue Oak Council", "English", "Open Source", "Software Development", "Legal", "Education", "Documentation", "Website", "Article"]
 ---
 Blue Oak Council opens the software commons up to those who can’t find or afford specialized legal help by bringing experienced lawyer-technologists together to publish free, practical materials about software licenses.
 
